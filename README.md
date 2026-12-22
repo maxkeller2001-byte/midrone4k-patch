@@ -1,6 +1,6 @@
 # midrone4k-patch
 
-Macht die alte **Mi Drone 4K**-App (Android, Versionscode 367) auf aktuellen
+Macht die alte **Mi Drone 4K**-App (Android, Version V 3.1.67.1, Versionscode 367) auf aktuellen
 Android-Geräten wieder benutzbar. Dieses Repository enthält **keine App und keine
 Firmware**, sondern nur ein Werkzeug, das deine eigene Original-APK umbaut.
 
@@ -29,8 +29,17 @@ Firmware**, sondern nur ein Werkzeug, das deine eigene Original-APK umbaut.
 
 ## Voraussetzungen
 
-- Die **Original-APK** der Mi Drone App, Versionscode 367.
-  SHA-256: `9baa68183f47fd01553ccd1f601a010ceec24938558f015e5a15003213af51cb`
+- Die **Original-APK** der Mi Drone App in genau dieser Version:
+
+  | | |
+  |---|---|
+  | Version | **V 3.1.67.1** (Versionscode 367) |
+  | Paketname | `com.fimi.soul` |
+  | Dateigröße | 87.266.197 Bytes (rund 83 MB) |
+  | SHA-256 | `9baa68183f47fd01553ccd1f601a010ceec24938558f015e5a15003213af51cb` |
+
+  Andere Versionen lehnt das Skript ab. Die Version steht in der installierten
+  Original-App unter Android-Einstellungen → Apps → Mi Drone.
 - [Python](https://www.python.org) 3.8 oder neuer
 - Java 17 oder neuer (`java` und `keytool` im Pfad)
 - [apktool](https://apktool.org) **3.0.3** als `apktool.jar` neben `patch.py`
@@ -114,7 +123,7 @@ Kartendaten © OpenStreetMap-Mitwirkende; Luftbilder © Esri und Datenlieferante
 ## English
 
 Unofficial tool that rebuilds **your own copy** of the old Mi Drone 4K Android app
-(version code 367) so that it works on current Android versions. This repository
+(version V 3.1.67.1, version code 367) so that it works on current Android versions. This repository
 contains **no app and no firmware**.
 
 > **Warning: use at your own risk.**
@@ -139,8 +148,17 @@ contains **no app and no firmware**.
 
 ### Requirements
 
-- The **original APK** of the Mi Drone app, version code 367.
-  SHA-256: `9baa68183f47fd01553ccd1f601a010ceec24938558f015e5a15003213af51cb`
+- The **original APK** of the Mi Drone app in exactly this version:
+
+  | | |
+  |---|---|
+  | Version | **V 3.1.67.1** (version code 367) |
+  | Package name | `com.fimi.soul` |
+  | File size | 87,266,197 bytes (about 83 MB) |
+  | SHA-256 | `9baa68183f47fd01553ccd1f601a010ceec24938558f015e5a15003213af51cb` |
+
+  The script rejects any other version. You find the version of an installed
+  original app under Android settings → Apps → Mi Drone.
 - [Python](https://www.python.org) 3.8 or newer
 - Java 17 or newer (`java` and `keytool` on the PATH)
 - [apktool](https://apktool.org) **3.0.3**, saved as `apktool.jar` next to `patch.py`

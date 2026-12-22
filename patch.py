@@ -122,7 +122,7 @@ def main():
     got = sha256(a.apk)
     if got != data['apk_sha256']:
         die('this is not the expected APK.\n  expected SHA-256 %s\n  found    SHA-256 %s\n'
-            'The patch only fits the Mi Drone app with version code 367.' % (data['apk_sha256'], got))
+            'The patch only fits the Mi Drone app V 3.1.67.1 (version code 367, 87266197 bytes).' % (data['apk_sha256'], got))
     ver = run([java, '-jar', apktool, '--version'], 'apktool').strip().splitlines()[-1].strip()
     if ver != data['apktool']:
         print('  WARNING: apktool %s found, the patch was made with %s. If a step fails, use that version.'
