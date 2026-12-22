@@ -25,6 +25,7 @@ Firmware**, sondern nur ein Werkzeug, das deine eigene Original-APK umbaut.
 | Gimbal-Firmware | Die App spielt die Gimbal-Firmware aus einer lokalen Datei auf, auch eine ältere Version. Auswahl über das zweite App-Icon „MiDrone Extras". |
 | Gimbal-Abstimmung | Die Gimbal-Empfindlichkeit lässt sich von 0 bis 120 einstellen (Original: 80 bis 120). Ob der Gimbal Werte unter 80 annimmt, ist ungetestet. |
 | Flugprotokolle | Dateinamen ohne Doppelpunkt, damit aktuelles Android sie speichern kann. Mit Drohne noch ungetestet. |
+| Update-Liste | Lesbare Firmware-Namen (Flugsteuerung, Fernsteuerung, Gimbal, Kamera …) statt Fragezeichen. Mit Drohne noch ungetestet. |
 | Android | Start auf aktuellen Android-Versionen (getestet mit Android 17 auf arm64). |
 
 ## Voraussetzungen
@@ -144,6 +145,7 @@ contains **no app and no firmware**.
 | Gimbal firmware | The app flashes the gimbal firmware from a local file, including an older version. Selection through the second launcher icon "MiDrone Extras". |
 | Gimbal tuning | Gimbal sensitivity adjustable from 0 to 120 (original: 80 to 120). Untested whether the gimbal accepts values below 80. |
 | Flight logs | Log file names without colons, so current Android can store them. Not yet tested with a drone. |
+| Update list | Readable firmware names (flight controller, remote controller, gimbal, camera …) instead of question marks. Not yet tested with a drone. |
 | Android | Starts on current Android versions (tested with Android 17 on arm64). |
 
 ### Requirements

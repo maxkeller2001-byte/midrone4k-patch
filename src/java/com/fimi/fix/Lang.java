@@ -113,6 +113,35 @@ public class Lang implements Application.ActivityLifecycleCallbacks, ComponentCa
     }
 
     /** Translates a German text that is fixed in the code when the app runs in English. */
+    /** Readable firmware name for the update screens; the names from the server are unreadable. */
+    public static String fw(int id, String orig) {
+        try {
+            boolean de = app == null || german(app);
+            switch (id) {
+                case 0: return de ? "Flugsteuerung" : "Flight controller";
+                case 1: return de ? "Fernsteuerung" : "Remote controller";
+                case 2: return de ? "Empf\u00e4nger" : "Receiver";
+                case 3: case 12: return "Gimbal";
+                case 4: case 13: return de ? "Kamera" : "Camera";
+                case 5: return de ? "WLAN-Modul" : "Wi-Fi module";
+                case 9: return de ? "Optischer Fluss" : "Optical flow";
+                case 10: return de ? "Flugverbotszonen" : "No-fly zones";
+                case 11: return de ? "Relais" : "Relay";
+            }
+            if (orig != null && orig.length() > 0) {
+                boolean ok = true;
+                for (int i = 0; i < orig.length(); i++) {
+                    char c = orig.charAt(i);
+                    if (c == '?' || c > 0x7e) { ok = false; break; }
+                }
+                if (ok) return orig;
+            }
+            return "Firmware " + id;
+        } catch (Throwable e) {
+            return orig;
+        }
+    }
+
     public static String t(String s) {
         try {
             if (s == null || app == null || german(app)) return s;
