@@ -1,0 +1,10 @@
+# never commit the app, firmware or signing keys
+*.apk
+*.idsig
+*.jks
+*.pass
+apktool.jar
+work/
+MI_GC_4K*
+MI_FC_4K*
+__pycache__/

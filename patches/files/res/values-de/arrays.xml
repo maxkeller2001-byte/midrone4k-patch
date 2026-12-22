@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="camera_menu">
+        <item>EV</item>
+        <item>Sättigung</item>
+        <item>Kontrast</item>
+        <item>Schärfe</item>
+        <item>Weißabgleich</item>
+    </string-array>
+    <string-array name="camera_mode">
+        <item>Kameramodus</item>
+        <item>Speichermodus</item>
+    </string-array>
+    <string-array name="camera_video_quality">
+        <item>Hoch</item>
+        <item>Mittel</item>
+        <item>Niedrig</item>
+    </string-array>
+    <string-array name="camera_video_timestamp">
+        <item>Datum</item>
+        <item>Uhrzeit</item>
+        <item>Datum/Uhrzeit</item>
+        <item>Aus</item>
+    </string-array>
+    <string-array name="drone_head">
+        <item>Zum Interessenpunkt</item>
+        <item>In Flugrichtung</item>
+        <item>Vom Interessenpunkt weg</item>
+        <item>Steuerknüppel</item>
+        <item>Anfangs-Flugrichtung</item>
+    </string-array>
+    <string-array name="history">
+        <item>Alle Flugspuren hochladen</item>
+        <item>Alle Flugspuren löschen</item>
+    </string-array>
+    <string-array name="modelcontrol">
+        <item>US-Modus (Mode 2)</item>
+        <item>Japan-Modus (Mode 1)</item>
+    </string-array>
+    <string-array name="operate_dialog_items">
+        <item>Vorschau</item>
+        <item>Löschen</item>
+    </string-array>
+    <string-array name="right_set">
+        <item>Helligkeit der weißen Frontlichter einstellen</item>
+        <item>Kamera-EV-Wert einstellen</item>
+        <item>GPS/ATTI-Modus wechseln</item>
+    </string-array>
+    <string-array name="sharpan">
+        <item>Standard</item>
+        <item>Hoch</item>
+    </string-array>
+    <string-array name="shot_mode">
+        <item>Normal</item>
+        <item>Timer</item>
+        <item>Serie</item>
+    </string-array>
+    <string-array name="version">
+        <item>Flugsteuerung</item>
+        <item>Fernsteuerung</item>
+        <item>Empfänger</item>
+        <item>-Achsen-Gimbal 1</item>
+        <item>-Achsen-Gimbal 2</item>
+        <item>Akku</item>
+    </string-array>
+    <string-array name="whitebalance">
+        <item>Auto</item>
+        <item>Glühlampe</item>
+        <item>d4000</item>
+        <item>d5000</item>
+        <item>Sonnig</item>
+        <item>Bewölkt</item>
+    </string-array>
+</resources>
