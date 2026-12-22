@@ -4458,6 +4458,28 @@
     }
    ]
   },
+  "smali/com/fimi/soul/biz/d/d.smali": {
+   "orig_sha256": "a78515bf01b9a6e20c8f0a1bbe4f28b3f1f4b89f6bc5046f8a2b708416e5ffa8",
+   "new_sha256": "0cc4cfcaf47253f6a31f05f48de0820dc1b43ba251cd7fb4d43f8b143fba7f19",
+   "ops": [
+    {
+     "pre": 3,
+     "del": 1,
+     "find": [
+      "da39a3ee5e",
+      "55c8e0d0c8",
+      "da39a3ee5e",
+      "4b0743facd",
+      "da39a3ee5e",
+      "e98ec4d37e",
+      "da39a3ee5e"
+     ],
+     "add": [
+      "    const-string v1, \"yyyy-MM-dd HH-mm-ss\""
+     ]
+    }
+   ]
+  },
   "smali/com/fimi/soul/biz/k/t.smali": {
    "orig_sha256": "f244cb2e6df7c4a74931218f71b9783a73038c414fcb39f8bb77f7953058e376",
    "new_sha256": "3079840cf456bb509ae6b4792e44f7aab0c2dae0e8f2bcb9f00ccbb185df4951",
@@ -4480,6 +4502,28 @@
       "    invoke-static {v0}, Lcom/fimi/fix/Lang;->t(Ljava/lang/String;)Ljava/lang/String;",
       "",
       "    move-result-object v0"
+     ]
+    }
+   ]
+  },
+  "smali/com/fimi/soul/drone/droneconnection/connection/d.smali": {
+   "orig_sha256": "241db58ffa96977f48ce237e4e5517892f5fd294789eda6aec58e137f1d68bd6",
+   "new_sha256": "5438ffb671cbc8b50e0069745ab7de134d3f973cfdf21d50648b0315f7de8670",
+   "ops": [
+    {
+     "pre": 3,
+     "del": 1,
+     "find": [
+      "da39a3ee5e",
+      "55c8e0d0c8",
+      "da39a3ee5e",
+      "4b0743facd",
+      "da39a3ee5e",
+      "e98ec4d37e",
+      "da39a3ee5e"
+     ],
+     "add": [
+      "    const-string v1, \"yyyy-MM-dd HH-mm-ss\""
      ]
     }
    ]
@@ -4802,6 +4846,28 @@
      ],
      "add": [
       "    sget-object v0, Landroid/graphics/Typeface;->DEFAULT:Landroid/graphics/Typeface;"
+     ]
+    }
+   ]
+  },
+  "smali/com/fimi/soul/module/setting/FlyLogsActivity.smali": {
+   "orig_sha256": "3e49502af3230c18f14d7dbb9bd9b4f9bf690b91287c24023f08463e3a1463bb",
+   "new_sha256": "4c4ec8fd1dbceb76692f645f05e8e3118980e24bc531380d9765387cda3e731b",
+   "ops": [
+    {
+     "pre": 3,
+     "del": 1,
+     "find": [
+      "da39a3ee5e",
+      "025a18af51",
+      "da39a3ee5e",
+      "89c61d5828",
+      "da39a3ee5e",
+      "c6dcd0b160",
+      "da39a3ee5e"
+     ],
+     "add": [
+      "    const-string v2, \"yyyy-MM-dd HH-mm-ss\""
      ]
     }
    ]

@@ -24,6 +24,7 @@ Firmware**, sondern nur ein Werkzeug, das deine eigene Original-APK umbaut.
 | Karte | OpenStreetMap und Luftbilder (Esri World Imagery) über der eingebauten Karte, mit Zwischenspeicher auf dem Handy. |
 | Gimbal-Firmware | Die App spielt die Gimbal-Firmware aus einer lokalen Datei auf, auch eine ältere Version. Auswahl über das zweite App-Icon „MiDrone Extras". |
 | Gimbal-Abstimmung | Die Gimbal-Empfindlichkeit lässt sich von 0 bis 120 einstellen (Original: 80 bis 120). Ob der Gimbal Werte unter 80 annimmt, ist ungetestet. |
+| Flugprotokolle | Dateinamen ohne Doppelpunkt, damit aktuelles Android sie speichern kann. Mit Drohne noch ungetestet. |
 | Android | Start auf aktuellen Android-Versionen (getestet mit Android 17 auf arm64). |
 
 ## Voraussetzungen
@@ -70,8 +71,9 @@ Optionen zeigt `python patch.py --help`.
 ## Bekannte Grenzen
 
 - Passt nur auf genau diese App-Version.
+- Bisher nur auf einem Windows-PC und einem Handy getestet.
 - Kein WLAN-Modus getestet, nur USB.
-- Flugprotokolle werden unter aktuellem Android nicht gespeichert.
+- Flugprotokolle bekommen Dateinamen ohne Doppelpunkt, damit aktuelles Android sie speichern kann. Mit Drohne noch ungetestet.
 - Englische Texte sind in engen Feldern teils stark abgekürzt.
 - Die Kartenkacheln kommen von OpenStreetMap und Esri. Bitte deren
   Nutzungsbedingungen beachten und nicht massenhaft Kacheln laden.
@@ -112,28 +114,81 @@ Kartendaten © OpenStreetMap-Mitwirkende; Luftbilder © Esri und Datenlieferante
 ## English
 
 Unofficial tool that rebuilds **your own copy** of the old Mi Drone 4K Android app
-(version code 367) so that it works on current Android versions. The repository
-contains no app and no firmware.
+(version code 367) so that it works on current Android versions. This repository
+contains **no app and no firmware**.
 
-**Use at your own risk.** No affiliation with Xiaomi or FIMI, no warranty. A drone
-can cause damage or injury; a firmware change can leave a device unusable. You are
-responsible for following local drone rules and for checking whether you may
-modify the app for yourself. Do not redistribute the patched APK.
+> **Warning: use at your own risk.**
+> This is a hobby project with no affiliation with Xiaomi or FIMI and no warranty.
+> A drone is an aircraft: a bug in the app or a firmware change can lead to a
+> crash, damage, injury or an unusable device. You are responsible for following
+> the drone rules where you fly and for checking whether you may modify the app
+> for yourself. Do not redistribute the patched APK.
 
-Changes: USB tethering connection to the 4K remote on Android 11+, German and
-English user interface (switchable), voice prompts through the Android speech
-engine, OpenStreetMap and Esri imagery map tiles, flashing the gimbal firmware
-from a local file (including an older version), gimbal sensitivity adjustable from 0 to 120 (original: 80 to 120; untested whether the gimbal accepts values below 80), a second launcher icon
-"MiDrone Extras" for these choices.
+### What the patch changes
 
-Requirements: the original APK (SHA-256 above), Python 3.8+, Java 17+,
-apktool 3.0.3 saved as `apktool.jar` next to `patch.py`, Android SDK build-tools,
-an arm64 phone.
+| Area | Change |
+|---|---|
+| Connection | The 4K remote is found again over USB tethering (from Android 11 on, phones hand out other addresses than the app expects). |
+| Language | German and English user interface instead of Chinese, switchable. |
+| Voice | Voice prompts through the Android text-to-speech engine in the chosen language. |
+| Map | OpenStreetMap and aerial imagery (Esri World Imagery) on top of the built-in map, cached on the phone. |
+| Gimbal firmware | The app flashes the gimbal firmware from a local file, including an older version. Selection through the second launcher icon "MiDrone Extras". |
+| Gimbal tuning | Gimbal sensitivity adjustable from 0 to 120 (original: 80 to 120). Untested whether the gimbal accepts values below 80. |
+| Flight logs | Log file names without colons, so current Android can store them. Not yet tested with a drone. |
+| Android | Starts on current Android versions (tested with Android 17 on arm64). |
+
+### Requirements
+
+- The **original APK** of the Mi Drone app, version code 367.
+  SHA-256: `9baa68183f47fd01553ccd1f601a010ceec24938558f015e5a15003213af51cb`
+- [Python](https://www.python.org) 3.8 or newer
+- Java 17 or newer (`java` and `keytool` on the PATH)
+- [apktool](https://apktool.org) **3.0.3**, saved as `apktool.jar` next to `patch.py`
+- Android SDK build-tools (`zipalign`, `apksigner`), for example from Android Studio
+- A 64-bit ARM phone (arm64-v8a)
+
+### Usage
 
 ```
 python patch.py path/to/original.apk
+```
+
+The script checks the APK, unpacks it, applies the changes, rebuilds and signs it.
+The result is `MiDrone-4K-patched.apk`.
+
+The first run creates a signing key (`midrone-patch.jks` and `midrone-patch.pass`).
+Keep both: only the same key lets you update the app later without uninstalling.
+If the original app is installed, uninstall it first.
+
+```
 adb install -r MiDrone-4K-patched.apk
 ```
 
-The first run creates a signing key (`midrone-patch.jks`, `midrone-patch.pass`);
-keep both for later updates. Uninstall the original app first.
+`python patch.py --help` lists the options.
+
+### Using the app
+
+- **Connect:** switch on USB tethering on the phone, then open the app.
+- **MiDrone Extras** (second icon): choose the language and the gimbal firmware.
+- **Gimbal firmware:** the firmware files are not included. If you have your own
+  files, put them as `MI_GC_4K.2006` and `MI_GC_4K.2030` into the folder
+  `MiDrone/firmware` on the phone. The app offers the chosen file as soon as its
+  version differs from the one on the gimbal.
+- **Map:** map tiles are stored when you look at them and are then available
+  without internet.
+
+### Known limits
+
+- Fits exactly this app version only.
+- Tested on one Windows PC and one phone so far.
+- Wi-Fi mode is untested, only USB.
+- English texts are heavily abbreviated in some narrow fields.
+- Map tiles come from OpenStreetMap and Esri. Respect their terms of use and do
+  not download tiles in bulk.
+
+### Legal
+
+The Mi Drone app, its firmware and all related trademarks belong to their
+respective owners. None of it is part of this repository. The files here are
+under the MIT license (see `LICENSE`).
+Map data © OpenStreetMap contributors; imagery © Esri and its data providers.
