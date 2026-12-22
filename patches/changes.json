@@ -5010,6 +5010,98 @@
     }
    ]
   },
+  "smali/com/fimi/soul/module/setting/gimaltuneparameter/GimalTuneParameterActivity.smali": {
+   "orig_sha256": "260f675fcd18b3add6ebfcdee844b90dab1f4fb41fabb3f7fb2a96d19ccb57bb",
+   "new_sha256": "852eef17f5e57bc0f312e2e7d164eb35dbc5a304d978049582a4d17afb368376",
+   "ops": [
+    {
+     "pre": 3,
+     "del": 1,
+     "find": [
+      "da39a3ee5e",
+      "f3ef619b39",
+      "da39a3ee5e",
+      "3755ae4ef7",
+      "da39a3ee5e",
+      "5f1b3f9190",
+      "da39a3ee5e"
+     ],
+     "add": [
+      "    const/16 v1, 0x0"
+     ]
+    }
+   ]
+  },
+  "smali/com/fimi/soul/module/setting/gimaltuneparameter/GimalTuneParameterView.smali": {
+   "orig_sha256": "05985db90cb811d2598a7c36d5f4a338c0cabc3d335849921a8e8e5a80fce75f",
+   "new_sha256": "23193d38881bfe250c2dc2af99072460a12141dd002142271ad52054836f0913",
+   "ops": [
+    {
+     "pre": 3,
+     "del": 1,
+     "find": [
+      "da39a3ee5e",
+      "302fc731e0",
+      "da39a3ee5e",
+      "3ea8ef4e1b",
+      "da39a3ee5e",
+      "bfc5536f50",
+      "da39a3ee5e"
+     ],
+     "add": [
+      "    const/16 v0, 0x0"
+     ]
+    },
+    {
+     "pre": 3,
+     "del": 1,
+     "find": [
+      "da39a3ee5e",
+      "302fc731e0",
+      "da39a3ee5e",
+      "3ea8ef4e1b",
+      "da39a3ee5e",
+      "bfc5536f50",
+      "da39a3ee5e"
+     ],
+     "add": [
+      "    const/16 v0, 0x0"
+     ]
+    },
+    {
+     "pre": 3,
+     "del": 1,
+     "find": [
+      "da39a3ee5e",
+      "35a010142e",
+      "da39a3ee5e",
+      "dc607993e4",
+      "da39a3ee5e",
+      "f0c18671a2",
+      "da39a3ee5e"
+     ],
+     "add": [
+      "    const/16 v1, 0xf0"
+     ]
+    },
+    {
+     "pre": 3,
+     "del": 1,
+     "find": [
+      "da39a3ee5e",
+      "f0c18671a2",
+      "da39a3ee5e",
+      "3ea8ef4e1b",
+      "da39a3ee5e",
+      "3f2f1f2b24",
+      "da39a3ee5e"
+     ],
+     "add": [
+      "    const/16 v0, 0x0"
+     ]
+    }
+   ]
+  },
   "smali/com/fimi/soul/module/update/a/a.smali": {
    "orig_sha256": "777032d222ff70ebb4e8d65087e50c8ab4791312cb4ecba957bbb0939799e00a",
    "new_sha256": "64f0702011d887226bfb36d9ae2a566903d8d5d97748412e85949f95a80f7194",

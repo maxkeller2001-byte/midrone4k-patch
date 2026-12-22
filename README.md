@@ -23,6 +23,7 @@ Firmware**, sondern nur ein Werkzeug, das deine eigene Original-APK umbaut.
 | Ansagen | Sprachausgabe über die Android-Sprachausgabe in der gewählten Sprache. |
 | Karte | OpenStreetMap und Luftbilder (Esri World Imagery) über der eingebauten Karte, mit Zwischenspeicher auf dem Handy. |
 | Gimbal-Firmware | Die App spielt die Gimbal-Firmware aus einer lokalen Datei auf, auch eine ältere Version. Auswahl über das zweite App-Icon „MiDrone Extras". |
+| Gimbal-Abstimmung | Die Gimbal-Empfindlichkeit lässt sich von 0 bis 120 einstellen (Original: 80 bis 120). Ob der Gimbal Werte unter 80 annimmt, ist ungetestet. |
 | Android | Start auf aktuellen Android-Versionen (getestet mit Android 17 auf arm64). |
 
 ## Voraussetzungen
@@ -122,7 +123,7 @@ modify the app for yourself. Do not redistribute the patched APK.
 Changes: USB tethering connection to the 4K remote on Android 11+, German and
 English user interface (switchable), voice prompts through the Android speech
 engine, OpenStreetMap and Esri imagery map tiles, flashing the gimbal firmware
-from a local file (including an older version), a second launcher icon
+from a local file (including an older version), gimbal sensitivity adjustable from 0 to 120 (original: 80 to 120; untested whether the gimbal accepts values below 80), a second launcher icon
 "MiDrone Extras" for these choices.
 
 Requirements: the original APK (SHA-256 above), Python 3.8+, Java 17+,
