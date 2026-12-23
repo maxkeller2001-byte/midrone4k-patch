@@ -5223,7 +5223,7 @@
   },
   "smali/com/fimi/soul/module/setting/gimaltuneparameter/GimalTuneParameterActivity.smali": {
    "orig_sha256": "260f675fcd18b3add6ebfcdee844b90dab1f4fb41fabb3f7fb2a96d19ccb57bb",
-   "new_sha256": "852eef17f5e57bc0f312e2e7d164eb35dbc5a304d978049582a4d17afb368376",
+   "new_sha256": "f27438cf96e59130791925a0ef9118d1fb4789d261714e23e91eda8d76751396",
    "ops": [
     {
      "pre": 3,
@@ -5238,7 +5238,7 @@
       "da39a3ee5e"
      ],
      "add": [
-      "    const/16 v1, 0x0"
+      "    const/16 v1, 0x32"
      ]
     }
    ]

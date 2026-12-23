@@ -23,7 +23,7 @@ Firmware**, sondern nur ein Werkzeug, das deine eigene Original-APK umbaut.
 | Ansagen | Sprachausgabe über die Android-Sprachausgabe in der gewählten Sprache. |
 | Karte | OpenStreetMap und Luftbilder (Esri World Imagery) über der eingebauten Karte, mit Zwischenspeicher auf dem Handy. |
 | Gimbal-Firmware | Die App spielt die Gimbal-Firmware aus einer lokalen Datei auf, auch eine ältere Version. Auswahl über das zweite App-Icon „MiDrone Extras". |
-| Gimbal-Abstimmung | Die Gimbal-Empfindlichkeit lässt sich von 0 bis 120 einstellen (Original: 80 bis 120). Braucht Gimbal-Firmware ab 2016; mit 2006 meldet die App „bitte aktualisieren“. Mit Firmware 2030 nahm der Gimbal im Test Werte bis hinunter zu 50 an. |
+| Gimbal-Abstimmung | Die Gimbal-Empfindlichkeit lässt sich von 0 bis 120 einstellen (Original: 80 bis 120). Braucht Gimbal-Firmware ab 2016; mit 2006 meldet die App „bitte aktualisieren“. Mit Firmware 2030 nimmt der Gimbal Werte bis hinunter zu 50 an; der Minus-Knopf hält deshalb bei 50 an. |
 | Flugprotokolle | Dateinamen ohne Doppelpunkt, damit aktuelles Android sie speichern kann. Mit Drohne noch ungetestet. |
 | Update-Liste | Lesbare Firmware-Namen (Flugsteuerung, Fernsteuerung, Gimbal, Kamera …) und ein neutraler Beschreibungstext statt Fragezeichen. |
 | Darstellung | Kurze Button-Beschriftungen bleiben einzeilig, die Schrift wird bei Bedarf verkleinert (ab Android 8). |
@@ -144,7 +144,7 @@ contains **no app and no firmware**.
 | Voice | Voice prompts through the Android text-to-speech engine in the chosen language. |
 | Map | OpenStreetMap and aerial imagery (Esri World Imagery) on top of the built-in map, cached on the phone. |
 | Gimbal firmware | The app flashes the gimbal firmware from a local file, including an older version. Selection through the second launcher icon "MiDrone Extras". |
-| Gimbal tuning | Gimbal sensitivity adjustable from 0 to 120 (original: 80 to 120). Needs gimbal firmware 2016 or newer; with 2006 the app asks for an update. With firmware 2030 the gimbal accepted values down to 50 in a test. |
+| Gimbal tuning | Gimbal sensitivity adjustable from 0 to 120 (original: 80 to 120). Needs gimbal firmware 2016 or newer; with 2006 the app asks for an update. With firmware 2030 the gimbal accepts values down to 50, so the minus button stops at 50. |
 | Flight logs | Log file names without colons, so current Android can store them. Not yet tested with a drone. |
 | Update list | Readable firmware names (flight controller, remote controller, gimbal, camera …) and a neutral description text instead of question marks. |
 | Layout | Short button labels stay on one line, the font shrinks if needed (Android 8 and later). |
