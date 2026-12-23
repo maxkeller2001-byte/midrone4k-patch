@@ -565,6 +565,27 @@
     }
    ]
   },
+  "res/layout/settingheardview.xml": {
+   "orig_sha256": "0bdff4a858eecb2073165cbf6a83fcdd3ebdfb84ecaea5aea19aec37fcd8d5c6",
+   "new_sha256": "8019d3d82dbf14001bd2a4277fe7da9aa9b39a34dc7d459bdfa6b28d097c63f7",
+   "ops": [
+    {
+     "pre": 3,
+     "del": 1,
+     "find": [
+      "b2363e60b9",
+      "86cc130956",
+      "1462c11f52",
+      "1afc4ddcdb",
+      "2037cd2cf4",
+      "da39a3ee5e"
+     ],
+     "add": [
+      "    <Button android:textSize=\"12.0dp\" android:textColor=\"@color/white\" android:gravity=\"center\" android:id=\"@id/gimal_reset_btn\" android:background=\"@drawable/fly_action_cancal_bg\" android:visibility=\"gone\" android:layout_width=\"0.0dp\" android:layout_height=\"0.0dp\" android:text=\"@string/cloud_setting_select_device\" android:layout_alignParentRight=\"true\" android:layout_centerVertical=\"true\" android:alpha=\"0.9\" app:layout_widthPercent=\"12.5%w\" app:layout_heightPercent=\"4.427%w\" app:layout_marginRightPercent=\"1.5625%w\" />"
+     ]
+    }
+   ]
+  },
   "res/layout/test_camra.xml": {
    "orig_sha256": "bfe7882d0dbd2ea038a893b9db93a2c72c45b436aef1510d87ef74fcc8d81e19",
    "new_sha256": "8cebafdefb1a065a5ef731e52f1af0a8b0d16f017d05713c6e3a4a96ba677102",
@@ -4530,7 +4551,7 @@
   },
   "smali/com/fimi/soul/entity/FirmwareInfo.smali": {
    "orig_sha256": "7b4001222686648d307c03ab25270a42474ae38bb44cf121e758f9c976d8f8e3",
-   "new_sha256": "4ae7555beb74e608d6feb68106441cdcf573f5e76d1190cd8d48eca72ee3a63a",
+   "new_sha256": "a5597cce1860de3b7cf9621f513c47731ee050f2e046adeb2f0f13dc1b346105",
    "ops": [
     {
      "pre": 3,
@@ -4569,12 +4590,30 @@
       "",
       "    move-result-object v0"
      ]
+    },
+    {
+     "pre": 3,
+     "del": 0,
+     "find": [
+      "5283f20edc",
+      "da39a3ee5e",
+      "a380d36190",
+      "da39a3ee5e",
+      "e0aa1266f8",
+      "7bd0594b83"
+     ],
+     "add": [
+      "",
+      "    invoke-static {v0}, Lcom/fimi/fix/Lang;->notes(Ljava/lang/String;)Ljava/lang/String;",
+      "",
+      "    move-result-object v0"
+     ]
     }
    ]
   },
   "smali/com/fimi/soul/entity/UpdateVersonBean.smali": {
    "orig_sha256": "d4d44d936126cbf6d8db7af87e13e9a505b95986a5d465814f12aa6fc798fb1c",
-   "new_sha256": "56af67e92f1381f701a609169e2d7ca509ed3dcb6116f9e06d45e007d5f9d4f3",
+   "new_sha256": "d97d78641c47f368d7c474df4e0ceef25f0d90e9edd408c93972b89f4cfb6daa",
    "ops": [
     {
      "pre": 3,
@@ -4610,6 +4649,24 @@
       "    iget-object v1, p0, Lcom/fimi/soul/entity/UpdateVersonBean;->sysname:Ljava/lang/String;",
       "",
       "    invoke-static {v0, v1}, Lcom/fimi/fix/Lang;->fw(ILjava/lang/String;)Ljava/lang/String;",
+      "",
+      "    move-result-object v0"
+     ]
+    },
+    {
+     "pre": 3,
+     "del": 0,
+     "find": [
+      "5283f20edc",
+      "da39a3ee5e",
+      "d340b5f7fe",
+      "da39a3ee5e",
+      "e0aa1266f8",
+      "7bd0594b83"
+     ],
+     "add": [
+      "",
+      "    invoke-static {v0}, Lcom/fimi/fix/Lang;->notes(Ljava/lang/String;)Ljava/lang/String;",
       "",
       "    move-result-object v0"
      ]

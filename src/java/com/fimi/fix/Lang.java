@@ -142,6 +142,21 @@ public class Lang implements Application.ActivityLifecycleCallbacks, ComponentCa
         }
     }
 
+    /** Update notes from the server are unreadable (question marks); show a plain text instead. */
+    public static String notes(String orig) {
+        try {
+            if (orig == null) return "";
+            boolean bad = orig.indexOf("??") >= 0;
+            for (int i = 0; !bad && i < orig.length(); i++) {
+                if (orig.charAt(i) > 0x2000) bad = true;
+            }
+            if (!bad) return orig;
+            return (app == null || german(app)) ? "Firmware-Update" : "Firmware update";
+        } catch (Throwable e) {
+            return orig;
+        }
+    }
+
     public static String t(String s) {
         try {
             if (s == null || app == null || german(app)) return s;
@@ -161,6 +176,7 @@ public class Lang implements Application.ActivityLifecycleCallbacks, ComponentCa
     }
 
     public void onActivityResumed(Activity a) {
+        UiFix.watch(a);
     }
 
     public void onActivityPaused(Activity a) {
